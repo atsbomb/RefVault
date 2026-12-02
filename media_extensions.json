@@ -1,0 +1,10 @@
+{
+  "_comment": "Edit these lists to add/remove supported file extensions. No code changes needed -- RefVault re-reads this file on startup. Extensions are lowercase, no leading dot.",
+
+  "previewable": {
+    "_comment": "Images and movies RefVault can decode and preview directly (thumbnail, scrub filmstrip, QuickPreview).",
+    "image": ["png", "jpg", "jpeg", "webp", "bmp", "tif", "tiff"],
+    "gif": ["gif"],
+    "video": ["mp4", "mov", "webm", "mkv", "avi", "m4v"]
+  }
+}

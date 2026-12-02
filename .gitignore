@@ -1,0 +1,11 @@
+__pycache__/
+MyReferences.refpack/
+Pose.refpack/
+VideoRefTest.refpack/
+Composition.refpack/
+Inspiration.refpack/
+.venv/
+build/
+dist/
+RefVault.spec
+OekakiArchive.refpack/
